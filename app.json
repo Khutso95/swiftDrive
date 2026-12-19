@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Swift Driver",
+    "slug": "swift-driver",
+    "scheme": "swift-driver",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.swift.driver"
+    },
+    "android": {
+      "package": "com.swift.driver",
+      "softwareKeyboardLayoutMode": "resize",
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0B0B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Swift Driver needs the camera to scan your ID and face before you can post departures.",
+          "microphonePermission": "Swift Driver does not record audio during identity checks.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": false
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Swift Driver uses your photos so you can set a driver profile picture.",
+          "cameraPermission": "Swift Driver uses the camera for your profile picture and identity checks."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Swift Driver uses your location to share live trip progress with passengers."
+        }
+      ],
+      "@react-native-community/datetimepicker"
+    ]
+  }
+}
